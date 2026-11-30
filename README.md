@@ -1,7 +1,6 @@
 # Hi, I'm Léo 👋
 
-- 23 yo french student 🇫🇷
-- UX/UI Designer
+- 24 yo french UX/UI designer 🇫🇷
 - Bachelor in Multimedia and Internet Professions (BUT MMI)
 - Master in Graphic and Interface Design (Master DGI)
 - DM me : contact.leosix@gmail.com 📧
